@@ -1,0 +1,8 @@
+name: HideMe
+version: 1.0
+main: org.example.hideme.HideMe
+api-version: '26.1'
+commands:
+  hide:
+    description: Прячет вас
+    usage: /hide
